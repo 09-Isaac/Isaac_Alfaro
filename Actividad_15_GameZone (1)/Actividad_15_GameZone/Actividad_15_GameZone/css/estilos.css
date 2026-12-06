@@ -1,0 +1,115 @@
+
+/* Estilos generales */
+body {
+    background-color: #212529;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: #111827;
+}
+
+/* Página principal */
+.portada {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.portada h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.portada p {
+    color: #ced4da;
+}
+
+/* Títulos */
+.titulo-seccion {
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Tarjetas de videojuegos */
+.card {
+    background-color: #343a40;
+    color: white;
+    height: 100%;
+    border: 1px solid #495057;
+}
+
+.card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-text {
+    color: #ced4da;
+}
+
+/* Pie de página */
+footer {
+    background-color: #111827;
+    padding: 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+/* Panel de administración */
+.contenedor {
+    background-color: #343a40;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+/* Tabla */
+.table {
+    color: white;
+}
+
+.table img {
+    width: 70px;
+    height: 50px;
+    object-fit: cover;
+}
+
+/* Ventana de inicio de sesión */
+.modal-content {
+    background-color: #212529;
+    color: white;
+}
+
+/* Quitar brillo azul de los campos */
+.form-control:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border-color: #ced4da !important;
+}
+
+/* Quitar iluminación de los inputs */
+input:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 576px) {
+
+    .portada h1 {
+        font-size: 35px;
+    }
+
+    .portada {
+        padding: 40px 15px;
+    }
+
+    .contenedor {
+        padding: 15px;
+    }
+
+}

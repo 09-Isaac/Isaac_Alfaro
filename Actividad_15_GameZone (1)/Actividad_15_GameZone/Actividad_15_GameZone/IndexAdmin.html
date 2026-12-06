@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone - Administrador</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                GameZone
+            </a>
+
+            <button class="btn btn-danger" onclick="cerrarSesion()">
+                Cerrar sesión
+            </button>
+
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <h2 class="mt-4">
+            Bienvenido <span id="bienvenidaUsuario"></span>
+        </h2>
+
+        <!-- Formulario -->
+        <section class="contenedor">
+
+            <h3>Administrar videojuegos</h3>
+
+            <input type="hidden" id="productoId">
+
+            <div class="mb-3">
+                <label for="nombreProd" class="form-label">
+                    Nombre del videojuego
+                </label>
+
+                <input
+                    type="text"
+                    id="nombreProd"
+                    class="form-control"
+                    placeholder="Nombre del videojuego"
+                >
+            </div>
+
+            <div class="mb-3">
+                <label for="precioProd" class="form-label">
+                    Precio
+                </label>
+
+                <input
+                    type="number"
+                    id="precioProd"
+                    class="form-control"
+                    min="0"
+                    step="0.01"
+                    placeholder="0.00"
+                >
+            </div>
+
+            <div class="mb-3">
+                <label for="imagenProd" class="form-label">
+                    Imagen del videojuego
+                </label>
+
+                <input
+                    type="file"
+                    id="imagenProd"
+                    class="form-control"
+                    accept="image/*"
+                >
+            </div>
+
+            <button
+                class="btn btn-primary"
+                id="btnGuardar"
+                onclick="guardarProductos()"
+            >
+                Guardar videojuego
+            </button>
+
+            <button
+                class="btn btn-secondary"
+                onclick="limpiarFormulario()"
+            >
+                Limpiar
+            </button>
+
+        </section>
+
+        <!-- Tabla -->
+        <section class="contenedor">
+
+            <h3>Videojuegos registrados</h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-dark table-striped align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Imagen</th>
+                            <th>ID</th>
+                            <th>Videojuego</th>
+                            <th>Precio</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaProductos"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/productos.js"></script>
+
+</body>
+</html>

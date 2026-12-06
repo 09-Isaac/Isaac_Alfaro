@@ -1,0 +1,33 @@
+ACTIVIDAD 15 - GAMEZONE
+
+Estructura:
+- index.html: vista pública y formulario de inicio de sesión.
+- IndexAdmin.html: panel de administración.
+- css/estilos.css: estilos propios.
+- js/login.js: inicio de sesión con DummyJSON.
+- js/catalogo.js: consulta del catálogo público con FreeToGame.
+- js/productos.js: operaciones CRUD de productos con DummyJSON.
+
+APIs utilizadas:
+1. FreeToGame: https://www.freetogame.com/api/games
+   Se utiliza para mostrar los videojuegos en la vista pública.
+2. DummyJSON:
+   Inicio de sesión: https://dummyjson.com/auth/login
+   Consulta: https://dummyjson.com/products?limit=8
+   Agregar: https://dummyjson.com/products/add
+   Actualizar: https://dummyjson.com/products/{id}
+   Eliminar: https://dummyjson.com/products/{id}
+
+IMPORTANTE:
+DummyJSON es una API de práctica. Las operaciones de agregar, actualizar y eliminar
+devuelven respuestas simuladas; no guardan cambios permanentes en su base de datos.
+Las credenciales de prueba de autenticación se deben consultar en la documentación
+actual de DummyJSON: https://dummyjson.com/docs/auth
+
+Para probar:
+1. Abrir index.html con Live Server o desde un servidor local.
+2. Consultar el catálogo público.
+3. Entrar en Administración e iniciar sesión con credenciales válidas de DummyJSON.
+4. Probar agregar, editar y eliminar en el panel.
+
+No se incluye una contraseña fija dentro del proyecto.
